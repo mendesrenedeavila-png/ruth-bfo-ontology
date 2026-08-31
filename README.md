@@ -86,3 +86,6 @@ data/processed/           Artefatos intermediários
 - Código: MIT
 - Dados MACULA: CC BY 4.0 (atribuição: "MACULA Hebrew Linguistic Datasets,
   Clear Bible, Inc.", conforme LICENSE do repositório de origem)
+
+Texto completo e regras de atribuição em [LICENSE.md](LICENSE.md).
+Para citar este trabalho, ver [CITATION.cff](CITATION.cff).

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Ruth BFO Ontology"
+message: "If you use this ontology, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Mendes de Ávila"
+    given-names: "Renê"
+repository-code: "https://github.com/mendesrenedeavila-png/ruth-bfo-ontology"
+abstract: >-
+  An ontology of the Book of Ruth built on Basic Formal Ontology (BFO 2020),
+  separating a textual layer (IAO information content entities) from a layer of
+  narrative referents (BFO continuants and occurrents) linked by aboutness
+  relations. Populated from the MACULA Hebrew linguistic datasets. Labels and
+  definitions are provided in English and Portuguese.
+keywords:
+  - ontology
+  - Basic Formal Ontology
+  - BFO
+  - OWL
+  - semantic web
+  - biblical studies
+  - Book of Ruth
+  - digital humanities
+license: CC-BY-4.0
+version: "0.1.0"
+date-released: "2026-08-31"
