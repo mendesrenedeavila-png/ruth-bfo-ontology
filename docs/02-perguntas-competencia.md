@@ -1,5 +1,7 @@
 # Perguntas de competência
 
+> Versão em inglês: [`en/02-competency-questions.md`](en/02-competency-questions.md). Ambos os arquivos são atualizados no mesmo commit.
+
 Perguntas que a ontologia deve ser capaz de responder. Cada uma será traduzida
 em SPARQL na fase F6 (`src/sparql/`). Critérios de qualidade de uma boa
 pergunta de competência:

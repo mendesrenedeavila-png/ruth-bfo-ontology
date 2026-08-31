@@ -1,5 +1,7 @@
 # Premissas e posicionamento
 
+> Versão em inglês: [`en/01-premises.md`](en/01-premises.md). Ambos os arquivos são atualizados no mesmo commit.
+
 ## Posicionamento confessional do autor
 
 1. O autor crê que a Bíblia é a Palavra de Deus e que, por ser a Palavra de um

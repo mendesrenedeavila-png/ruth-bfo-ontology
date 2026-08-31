@@ -1,5 +1,7 @@
 # Registro de decisões de modelagem (ADR)
 
+> Versão em inglês: [`en/03-modeling-decisions.md`](en/03-modeling-decisions.md). Ambos os arquivos são atualizados no mesmo commit.
+
 Formato: contexto → opções consideradas → decisão → consequências.
 Uma decisão registrada pode ser revertida; o registro é o que importa.
 
@@ -52,7 +54,7 @@ Candidatas já identificadas na análise preliminar:
 
 ## ADR-005 — Política de idiomas: artefato neutro, anotações EN + PT
 
-- **Status:** aceita
+- **Status:** aceita (emendada pela ADR-006)
 - **Contexto:** o projeto deve ser útil ao maior número de pessoas; o autor
   trabalha em português e o ecossistema internacional (NCOR/OBO) opera em
   inglês.
@@ -66,6 +68,20 @@ Candidatas já identificadas na análise preliminar:
 - **Consequências:** adicionar novos idiomas custa apenas tradução de
   anotações; toda classe nasce com duas anotações mínimas (disciplina extra);
   ferramentas como Protégé exibem o idioma preferido do usuário.
-- **Documentação:** README bilíngue; documentos metodológicos em português
-  (idioma de trabalho do autor) com sumários em inglês, migrando para versão
-  integral em inglês na fase de divulgação (pós-F6).
+- **Documentação:** ver ADR-006 (esta previsão foi emendada).
+
+## ADR-006 — Documentação mantida nos dois idiomas desde o início
+
+- **Status:** aceita (emenda a ADR-005)
+- **Contexto:** a ADR-005 originalmente adiava a documentação integral em
+  inglês para depois da F6, para evitar manter dois alvos móveis sincronizados.
+  O autor optou por tornar a documentação bilíngue desde já, para maximizar
+  alcance.
+- **Decisão:** originais em português em `docs/`, versões em inglês em
+  `docs/en/`, com README bilíngue. **As duas versões devem ser atualizadas no
+  mesmo commit.**
+- **Consequências:** maior alcance e revisibilidade antecipada pela comunidade
+  internacional; custo: toda alteração de documentação é feita duas vezes, com
+  risco permanente de divergência se a regra do mesmo commit não for observada.
+  Se as versões divergirem na prática, esta ADR deve ser revista em vez de
+  silenciosamente violada.

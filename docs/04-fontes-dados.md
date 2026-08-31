@@ -1,5 +1,7 @@
 # Fontes de dados e proveniência
 
+> Versão em inglês: [`en/04-data-sources.md`](en/04-data-sources.md). Ambos os arquivos são atualizados no mesmo commit.
+
 | Fonte | Uso | Licença | Observações |
 |-------|-----|---------|-------------|
 | MACULA Hebrew (Clear Bible) | Texto WLC, morfologia, papéis semânticos, referentes de participantes, sentidos SDBH | CC BY 4.0 | Arquivos `WLC/lowfat/08-Rut-001..004-lowfat.xml`; atribuição obrigatória |
